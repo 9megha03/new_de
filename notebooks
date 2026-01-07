@@ -25,3 +25,10 @@
  "nbformat": 4,
  "nbformat_minor": 5
 }
+{
+    name: "new_de",
+    build: {
+        dockerfile: "Dockerfile",
+        context: "."
+    },
+}
